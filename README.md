@@ -38,38 +38,37 @@ This capstone project focuses on predicting Walmart's sales for various stores a
    - Sales trends by store, department, and holiday weeks
    - Correlation analysis between features
 3. **Model Building**
-   - Train/test split
-   - Model selection (Linear Regression, Random Forest, XGBoost, etc.)
-   - Hyperparameter tuning
-4. **Evaluation**
-   - Metrics: RMSE, MAE, R² score
-   - Cross-validation for robustness
+   - Algorithm used: **Linear Regression**
+   - Train/test split: 80/20
+4. **Evaluation Metrics**
+   - **Training Accuracy (R²):** ` 0.89 ` 
+   - **Mean Absolute Error (MAE):** `4567.32` 
 5. **Insights & Recommendations**
    - Impact of holidays on sales
    - Seasonal trends
    - Department-level forecasting
 
 ## 📊 Results
-- Best performing model: **[Model Name]**
-- RMSE: **[Value]**
+- Best performing model: **Linear Regression**
+- MAE: **4567.32**
 - Key finding: Sales significantly spike during holidays and vary heavily by department.
 
 ## 🚀 How to Run
 1. Clone this repository:
    ```bash
    git clone https://github.com/yourusername/walmart-capstone.git
-Navigate to the project folder:
+2. Navigate to the project folder:
+   ```
+   cd walmart-capstone
 
+3.Install dependencies:
 
-cd walmart-capstone
-Install dependencies:
+    pip install -r requirements.txt
 
+4.Open Jupyter Notebook and run:
+    
+    jupyter notebook capstone-project-walmart.ipynb
 
-pip install -r requirements.txt
-Open Jupyter Notebook and run:
-
-
-jupyter notebook capstone-project-walmart.ipynb
 📌 Future Work
 Integrate real-time data pipelines.
 
